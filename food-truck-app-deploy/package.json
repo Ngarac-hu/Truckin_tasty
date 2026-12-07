@@ -1,0 +1,20 @@
+{
+  "name": "food-truck-app-deploy",
+  "version": "1.0.0",
+  "description": "Truckin' Tasty food truck web app: payroll, recipes, daily sales, expenses, waste, clock in/out, staff and admin login.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
